@@ -45,8 +45,8 @@
     <td width="50%" valign="top">
       <h3 align="center">TokenForge</h3>
       <p align="center"><strong>C++ LLM Inference Engine</strong></p>
-      <p align="center"><a href="https://github.com/fatinm1/LLM-Engine#60-second-demo"><img src="./profile/previews/tokenforge.jpg" width="360" height="203" alt="TokenForge native desktop inference interface" /></a></p>
-      <p align="center"><a href="https://fatinm1.github.io/LLM-Engine/">Live site</a> · <a href="https://github.com/fatinm1/LLM-Engine">Code</a> · <a href="https://github.com/user-attachments/assets/ec7305f8-c943-4d77-a3be-2e6035fe17e0">Watch 60-second demo</a></p>
+      <p align="center"><a href="https://fatin.dev/demos/tokenforge-demo.mp4"><img src="https://raw.githubusercontent.com/fatinm1/portfolio/master/public/demos/tokenforge-poster.jpg" width="360" height="203" alt="TokenForge demo video title card" /></a></p>
+      <p align="center"><a href="https://fatinm1.github.io/LLM-Engine/">Live site</a> · <a href="https://github.com/fatinm1/LLM-Engine">Code</a> · <a href="https://fatin.dev/demos/tokenforge-demo.mp4">Watch 60-second demo</a></p>
       <p>A local inference engine built from scratch in C++: GGUF model loading, tokenization, transformer computation, KV caching, sampling, and a native desktop interface. Runs supported language models on CPU without an inference library.</p>
       <p><strong>Engineering highlight:</strong> A custom inference pipeline connects GGUF loading, tokenization, transformer computation, KV caching, and sampling without an inference library.</p>
       <p align="center">
@@ -62,8 +62,8 @@
     <td width="50%" valign="top">
       <h3 align="center">LectureKit</h3>
       <p align="center"><strong>Multi-Agent Lecture Study Platform</strong></p>
-      <p align="center"><a href="https://github.com/fatinm1/lectureKit#60-second-demo"><img src="./profile/previews/lecturekit.jpg" width="360" height="203" alt="LectureKit study dashboard with timestamped outline and summaries" /></a></p>
-      <p align="center"><a href="https://lecture-kit.vercel.app/">Live site</a> · <a href="https://github.com/fatinm1/lectureKit">Code</a> · <a href="https://github.com/user-attachments/assets/46d76fdf-15e6-48e3-a01e-830889ccd648">Watch 60-second demo</a></p>
+      <p align="center"><a href="https://fatin.dev/demos/lecturekit-demo.mp4"><img src="https://raw.githubusercontent.com/fatinm1/portfolio/master/public/demos/lecturekit-poster.jpg" width="360" height="203" alt="LectureKit demo video title card" /></a></p>
+      <p align="center"><a href="https://lecture-kit.vercel.app/">Live site</a> · <a href="https://github.com/fatinm1/lectureKit">Code</a> · <a href="https://fatin.dev/demos/lecturekit-demo.mp4">Watch 60-second demo</a></p>
       <p>Turns public YouTube lectures into timestamped outlines, summaries, flashcards, semantic search, and translated study material. Six AI agents also support faculty pedagogy audits and curriculum coverage reports.</p>
       <p><strong>Engineering highlight:</strong> Local transcript embeddings and a persistent ChromaDB index support semantic search with timestamped source context.</p>
       <p align="center">
