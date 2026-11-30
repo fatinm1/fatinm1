@@ -48,7 +48,7 @@
       <p align="center"><a href="https://fatin.dev/demos/tokenforge-demo.mp4"><img src="https://raw.githubusercontent.com/fatinm1/portfolio/master/public/demos/tokenforge-poster.jpg" width="360" height="203" alt="TokenForge demo video title card" /></a></p>
       <p align="center"><a href="https://fatinm1.github.io/LLM-Engine/">Live site</a> · <a href="https://github.com/fatinm1/LLM-Engine">Code</a> · <a href="https://fatin.dev/demos/tokenforge-demo.mp4">Watch 60-second demo</a></p>
       <p>A local inference engine built from scratch in C++: GGUF model loading, tokenization, transformer computation, KV caching, sampling, and a native desktop interface. Runs supported language models on CPU without an inference library.</p>
-      <p><strong>Engineering highlight:</strong> A custom inference pipeline connects GGUF loading, tokenization, transformer computation, KV caching, and sampling without an inference library.</p>
+      <p><strong>Engineering highlight:</strong> Hand-written NEON and AVX2 kernels run directly on the 4–6-bit quantized weights, matching llama.cpp's CPU backend on an Apple M4 (74.6 vs 71.9 tokens/s at 4 threads) with memory close to the model file size.</p>
       <p align="center">
         <img src="https://skillicons.dev/icons?i=cpp&amp;theme=dark" height="40" title="C++" alt="C++" />
         <img src="https://raw.githubusercontent.com/fatinm1/fatinm1/main/opengl.png" width="40" height="40" title="OpenGL" alt="OpenGL" />
@@ -108,8 +108,11 @@
 
 ## ✍️ Technical Writing
 
-**[Why llama.cpp is almost 9x faster than my LLM engine](https://fatin.dev/writing/llm-engine-benchmark)**  
-Benchmarking my C++ inference engine against llama.cpp on an Apple M4, examining memory and compute bottlenecks, and identifying the next optimizations.
+**[How my from-scratch LLM engine caught up with llama.cpp on the CPU](https://fatin.dev/writing/llm-engine-closing-the-gap)** · November 2026  
+Running directly on quantized weights took my C++ engine from 12.6 to 74.6 tokens/s on an Apple M4, level with llama.cpp's CPU backend: what changed, what the numbers show, and what's still missing.
+
+**[Why llama.cpp is almost 9x faster than my LLM engine](https://fatin.dev/writing/llm-engine-benchmark)** · October 2026  
+Benchmarking my C++ inference engine against llama.cpp on an Apple M4 and tracing the gap to memory traffic, single-threaded math and unbatched prompts.
 
 ---
 
