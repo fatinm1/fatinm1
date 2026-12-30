@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=FC4C02&center=true&vCenter=true&width=700&height=70&lines=Hi+there%2C+I'm+Fatin+%F0%9F%91%8B;AI+Infrastructure+%26+Full-Stack+Engineer;Building+production-grade+systems;Open+to+Internships+%26+New+Grad+SWE+Roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=FC4C02&center=true&vCenter=true&width=700&height=70&lines=Hi+there%2C+I'm+Fatin+%F0%9F%91%8B;AI+Infrastructure+%26+Backend+Engineer;Building+production-grade+systems;Open+to+Full-Time+SWE+Roles" alt="Typing SVG" />
 </a>
 
 <p><strong>Software engineer working on AI infrastructure and backend systems.</strong><br/>B.S. Computer Science, UMBC, December 2026.</p>
@@ -28,9 +28,9 @@
 
 ### 👨‍💻 About Me
 
-🎓 &nbsp; CS @ UMBC, graduating **December 2026**
+🎓 &nbsp; B.S. Computer Science, UMBC, graduated **December 2026**
 <br/>
-🔧 &nbsp; Building across **Full-Stack, Data Engineering & AI**
+🔧 &nbsp; Looking for **full-time backend and AI infrastructure roles**
 <br/>
 📍 &nbsp; Based in **Elkridge, MD**
 <br/>
@@ -180,8 +180,8 @@ Benchmarking my C++ inference engine against llama.cpp on an Apple M4 and tracin
 ---
 
 <div align="center">
-  <strong>Open to software engineering internships and new-grad roles.</strong>
-  <p>Interested in backend, full-stack, and AI infrastructure. Graduating December 2026.</p>
+  <strong>Looking for full-time software engineering roles.</strong>
+  <p>Focused on backend and AI infrastructure. Graduated from UMBC in December 2026.</p>
   <p><a href="mailto:fatinm1@umbc.edu">Email me</a> · <a href="https://fatin.dev">View my portfolio</a></p>
   <br/><br/>
   <a href="https://linkedin.com/in/fatin-mojumder">
