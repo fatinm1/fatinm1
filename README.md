@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=FC4C02&center=true&vCenter=true&width=700&height=70&lines=Hi+there%2C+I'm+Fatin+%F0%9F%91%8B;AI+Infrastructure+%26+Full-Stack+Engineer;Building+production-grade+systems;Open+to+Internships+%26+New+Grad+SWE+Roles" alt="Typing SVG" />
 </a>
 
-<p>I build AI applications and the systems underneath them—from a C++ inference engine to tools for learning and document review.</p>
+<p><strong>Software engineer working on AI infrastructure and backend systems.</strong><br/>B.S. Computer Science, UMBC, December 2026.</p>
 
 <br/>
 
