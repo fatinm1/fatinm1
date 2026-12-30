@@ -65,13 +65,13 @@
       <p align="center"><a href="https://fatin.dev/demos/lecturekit-demo.mp4"><img src="https://raw.githubusercontent.com/fatinm1/portfolio/master/public/demos/lecturekit-poster.jpg" width="360" height="203" alt="LectureKit demo video title card" /></a></p>
       <p align="center"><a href="https://lecture-kit.vercel.app/">Live site</a> · <a href="https://github.com/fatinm1/lectureKit">Code</a> · <a href="https://fatin.dev/demos/lecturekit-demo.mp4">Watch 60-second demo</a></p>
       <p>Turns public YouTube lectures into timestamped outlines, summaries, flashcards, semantic search, and translated study material. Six AI agents also support faculty pedagogy audits and curriculum coverage reports.</p>
-      <p><strong>Engineering highlight:</strong> Local transcript embeddings and a persistent ChromaDB index support semantic search with timestamped source context.</p>
+      <p><strong>Engineering highlight:</strong> Local transcript embeddings stored in Postgres with pgvector support semantic search and a lecture chat that cites timestamps.</p>
       <p align="center">
         <img src="https://skillicons.dev/icons?i=nextjs,typescript,fastapi&amp;theme=dark" height="40" title="Next.js, TypeScript, FastAPI" alt="Next.js, TypeScript, FastAPI" />
         <img src="https://img.shields.io/badge/-D97757?style=flat-square&amp;logo=anthropic&amp;logoColor=white" width="40" height="40" title="Claude API" alt="Claude API" />
-        <img src="https://raw.githubusercontent.com/fatinm1/fatinm1/main/chromadb%20(1).png" width="40" height="40" title="ChromaDB" alt="ChromaDB" />
+        <img src="https://skillicons.dev/icons?i=postgres,redis&amp;theme=dark" height="40" title="PostgreSQL (pgvector), Redis" alt="PostgreSQL (pgvector), Redis" />
       </p>
-      <p align="center"><sub>Next.js · TypeScript · FastAPI · Claude API · ChromaDB</sub></p>
+      <p align="center"><sub>Next.js · TypeScript · FastAPI · Claude API · Postgres + pgvector · Redis</sub></p>
     </td>
   </tr>
   <tr>
